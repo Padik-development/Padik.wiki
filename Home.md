@@ -16,4 +16,4 @@
 
 # Ресурсы
 1. [Общее](https://github.com/Padik-development/Padik/wiki/%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
-2. [Репозитории]()
+2. [Репозитории](https://github.com/Padik-development/Padik/wiki/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8)
