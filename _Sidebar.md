@@ -6,4 +6,7 @@
 
 ### 6.07.24
 TODO по Godot:
+- [License](https://docs.godotengine.org/en/latest/about/complying_with_licenses.html)
 - [C++ codestyle](https://docs.godotengine.org/en/latest/contributing/development/code_style_guidelines.html#)
+- [Rendering method](https://docs.godotengine.org/en/latest/about/list_of_features.html#rendering)
+- [AI](https://godotengine.org/asset-library/asset/1937)
