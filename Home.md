@@ -17,7 +17,8 @@
 # Ресурсы
 1. [Общее](https://github.com/Padik-development/Padik/wiki/%D0%9E%D0%B1%D1%89%D0%B5%D0%B5)
 2. [Репозитории](https://github.com/Padik-development/Padik/wiki/%D0%A0%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8)
+3. [Туториалы]()
 
 # Тест-проекты
 1. [Snake game](https://github.com/Padik-development/Padik/wiki/Snake-game)
-2. [Packman game](https://github.com/Padik-development/Padik/wiki/Packman-game)
+2. [Pacman game](https://github.com/Padik-development/Padik/wiki/Pacman-game)
