@@ -1,5 +1,9 @@
 # Padic
 
+# Roadmap's
+14.07 - 21.07 [PD-1](https://github.com/Padik-development/Padik/wiki/RoadMap-1)
+
+
 # Игровые моменты
 1. [Концепт](https://github.com/Padik-development/Padik/wiki/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%82)
 1. [Визуальный стиль](https://github.com/Padik-development/Padik/wiki/%D0%92%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%B8%D0%BB%D1%8C)
