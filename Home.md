@@ -2,10 +2,7 @@
 
 # Roadmap's
 
-### 14.07 - 21.07 
-
-[PD-1](https://github.com/Padik-development/Padik/wiki/RoadMap-1)
-
+#### 14.07 - 21.07 [Road Map 1](https://github.com/Padik-development/Padik/wiki/RoadMap-1)
 
 # Игровые моменты
 1. [Концепт](https://github.com/Padik-development/Padik/wiki/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%82)
